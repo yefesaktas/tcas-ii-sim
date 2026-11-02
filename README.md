@@ -6,6 +6,10 @@ A soft real-time, multithreaded Traffic Collision Avoidance System (TCAS-II) sim
 
 This project simulates airspace traffic, evaluates collision threats (Traffic Advisories & Resolution Advisories), and displays the environment on a terminal-based radar screen.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/101af1c2-d2ad-476d-96dc-a82fa1df60f9" alt="tcas_ra_alert_demo" width="100%">
+</p>
+
 ## Features
 
 * **Multithreaded Architecture:** Independent threads for radar tracking, threat logic calculation, and display rendering.
